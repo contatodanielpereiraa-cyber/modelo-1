@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arte & Gráfica | Personalizados e impressões</title>
+<meta name="description" content="Topos de bolo, camisas personalizadas, xerox, impressão, plastificação, papelaria personalizada, canecas e copos. Peça seu orçamento pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Lora:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="topo">Sua ideia, nosso papel! Peça seu orçamento pelo WhatsApp</div>
+
+<header>
+  <div class="wrap barra">
+    <a href="#inicio" class="logo"><img src="logo.jpg" alt="Arte & Gráfica"></a>
+    <button class="menu-btn" aria-label="Abrir menu" id="menuBtn">☰</button>
+    <nav id="menu">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#servicos">Impressões</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#orcamento">Orçamento</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+    <a class="btn zap-link" href="https://wa.me/qr/XT5UCBTZNL47K1" data-msg="Olá! Vim pelo site da Arte & Gráfica e gostaria de saber mais.">WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <div class="slogan">Sua ideia, nosso papel!</div>
+      <h1>Personalizados e impressões feitos com carinho</h1>
+      <p>Topos de bolo, camisas, canecas, copos, papelaria personalizada e serviços de impressão. Mais que impressão, realizamos ideias.</p>
+      <div class="acoes">
+        <a class="btn" href="#produtos">Conheça nossos produtos</a>
+        <a class="btn ghost" href="#orcamento">Pedir orçamento</a>
+      </div>
+    </div>
+    <img src="susan-lu4esm-butterfly-10127_512.gif" alt="boboleda">
+
+  </div>
+</section>
+
+<div class="beneficios">
+  <div class="wrap">
+    <div><b>Feito sob medida</b>Do seu jeito</div>
+    <div><b>Atendimento no WhatsApp</b>Rápido e direto</div>
+    <div><b>Vários produtos</b>Do papel à caneca</div>
+    <div><b>Acabamento com cuidado</b>Detalhes que encantam</div>
+  </div>
+</div>
+
+<div class="carrossel" id="carrosselProdutos">
+  <div class="carrossel-slides">
+    <img src="banner1.png" alt="Natal Personalizado" class="ativo">
+    <img src="banner2.png" alt="Banner Natalino">
+    <img src="banner3.png" alt="papelaria Persolizada">
+  </div>
+</div>
+
+<section class="bloco" id="categorias">
+  <div class="wrap">
+    <div class="titulo">
+      <h2>Categorias populares</h2>
+      <div class="divisor">♥</div>
+    </div>
+
+    <div class="cats">
+      <a class="cat" href="#produtos"><span>🎂</span>Topos de bolo</a>
+      <a class="cat" href="#produtos"><span>👕</span>Camisas</a>
+      <a class="cat" href="#produtos"><span>☕</span>Canecas</a>
+      <a class="cat" href="#produtos"><span>🥤</span>Copos</a>
+      <a class="cat" href="#produtos"><span>📒</span>Papelaria</a>
+      <a class="cat" href="#servicos"><span>🖨️</span>Impressões</a>
+    </div>
+  </div>
+</section>
+
+<!-- vitrine principal dos produtos -->
+<section class="bloco" id="produtos" style="padding-top:0">
+  <div class="wrap">
+    <div class="titulo">
+      <h2>Nossos produtos</h2>
+      <p>Clique em qualquer item para ver mais detalhes.</p>
+      <div class="divisor">♥️</div>
+    </div>
+
+    <div class="grade">
+      
+      <!-- Card 1: Topos de bolo -->
+      <article class="card">
+        <div class="foto" onclick="abrirPagina('pagina-topos')">🎂</div>
+        <div class="txt">
+          <h3>Topos de bolo</h3>
+          <p>Temas para aniversários e festas, com a sua ideia no centro do bolo.</p>
+          <button type="button" class="btn" onclick="abrirPagina('pagina-topos')">Conheça o nosso trabalho</button>
+        </div>
+      </article>
+
+      <!-- Card 2: Camisas -->
+      <article class="card">
+        <div class="foto" onclick="abrirPagina('pagina-camisas')">👕</div>
+        <div class="txt">
+          <h3>Camisas personalizadas</h3>
+          <p>Para família, equipe, eventos ou presente. Escolha a arte e o tamanho.</p>
+          <button type="button" class="btn" onclick="abrirPagina('pagina-camisas')">Conheça o nosso trabalho</button>
+        </div>
+      </article>
+
+      <!-- Card 3: Canecas (ATUALIZADO) -->
+      <article class="card">
+        <div class="foto" onclick="abrirPagina('pagina-canecas')">☕</div>
+        <div class="txt">
+          <h3>Canecas</h3>
+          <p>Canecas personalizadas com foto, nome ou frase para presentear.</p>
+          <button type="button" class="btn" onclick="abrirPagina('pagina-canecas')">Conheça o nosso trabalho</button>
+        </div>
+      </article>
+
+      <!-- Card 4: Copos (ATUALIZADO) -->
+      <article class="card">
+        <div class="foto" onclick="abrirPagina('pagina-copos')">🥤</div>
+        <div class="txt">
+          <h3>Copos</h3>
+          <p>Copos personalizados para festas, lembrancinhas e uso no dia a dia.</p>
+          <button type="button" class="btn" onclick="abrirPagina('pagina-copos')">Conheça o nosso trabalho</button>
+        </div>
+      </article>
+
+      <!-- Card 5: Papelaria personalizada (ATUALIZADO) -->
+      <article class="card">
+        <div class="foto" onclick="abrirPagina('pagina-papelaria')">📒</div>
+        <div class="txt">
+          <h3>Papelaria personalizada</h3>
+          <p>Tags, adesivos, convites, cadernos e muito mais com a sua identidade.</p>
+          <button type="button" class="btn" onclick="abrirPagina('pagina-papelaria')">Conheça o nosso trabalho</button>
+        </div>
+      </article>
+
+      <!-- Card 6: E muito mais (Mantido com link direto para WhatsApp) -->
+      <article class="card">
+        <div class="foto">✨</div>
+        <div class="txt">
+          <h3>E muito mais</h3>
+          <p>Tem outra ideia? Conte para a gente e vamos transformar em realidade.</p>
+          <a class="btn zap-link" href="https://wa.me/qr/XT5UCBTZNL47K1" data-msg="Olá! Tenho uma ideia de personalizado e gostaria de conversar.">Falar com a gente</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- Página 1: Topos de Bolo -->
+<section class="bloco pagina-apresentacao" id="pagina-topos" style="display: none;">
+  <div class="wrap">
+    <div class="banner-apresentacao">
+      <img src="papelarias-fotos/topodebolo-3d.png" alt="Topos de bolo personalizados">
+    </div>
+    <div class="texto-apresentacao">
+      <h2>Topos de Bolo Personalizados</h2>
+      <p>Topo de bolo personalizado: deixe sua comemoração ainda mais especial Personalize seu bolo com criatividade e originalidade.</p>
+      
+        <p>Topo de bolo personalizado é um elemento decorativo que ajuda a destacar o bolo e complementar a identidade visual de uma comemoração. 
+        
+        Com diferentes possibilidades de cores, formatos, personagens, nomes e mensagens, ele permite criar uma decoração que combina com o tema escolhido para cada ocasião. Seja para aniversários, festas infantis, casamentos, chás comemorativos ou outras celebrações, esse pequeno detalhe pode fazer parte da composição da mesa e deixar o momento ainda mais especial.
+        
+        Na Arte & Grafia, buscamos oferecer opções de personalização para quem deseja transformar ideias em peças decorativas, desenvolvidas de acordo com o estilo e a proposta de cada comemoração.</p>
+        
+        <h2> Topos de bolo para diferentes ocasiões. </h2>
+        
+        <p>Cada comemoração possui uma identidade própria. Por isso, a escolha do topo de bolo pode acompanhar o tema, as cores e os elementos que representam o evento.</p>
+        
+        <h3> Modelos para aniversários infantis: </h3>
+        <p>Modelos com personagens, animais, desenhos, números e elementos coloridos para acompanhar o universo das crianças.</p>
+        
+        <h3> Modelos para aniversários adultos: </h3>
+        <p>Opções com nomes, idade, frases, elementos modernos e combinações de cores que representam a personalidade do aniversariante.</p>
+        
+        <h3> Casamentos:</h3> Peças com nomes dos noivos, iniciais, datas especiais e detalhes delicados para complementar a decoração.
+        
+        <h3> Chás comemorativos: </h3> Modelos para chá de bebê, chá revelação e outras celebrações, com elementos que combinam com a proposta do evento.
+        
+        <h3> Datas especiais: </h3> Personalizações para comemorações familiares, festas temáticas e momentos importantes.
+        
+        <h3> Como escolher o topo de bolo ideal </h3>
+        
+        <p> Conseguir um resultado harmonioso, é interessante considerar o tamanho do bolo, o tema da festa e a paleta de cores utilizada na decoração.
+        
+        O modelo escolhido deve apresentar boa proporção em relação ao bolo, permitindo que os elementos decorativos sejam visualizados sem comprometer a composição.
+        
+        Também é importante conferir a escrita dos nomes, números, frases e demais informações antes de aprovar a arte.</p>
+        
+        <h3>Transforme sua ideia em uma decoração personalizada</h3>
+        
+        <p> O topo de bolo pode carregar uma mensagem, representar um personagem ou marcar uma data importante. Por isso, cada detalhe da personalização contribui para tornar a comemoração mais próxima do estilo de quem está celebrando.
+        
+        Na Arte & Grafia, você pode consultar as possibilidades de criação e produção de topos de bolo personalizados, conforme os modelos e materiais disponíveis.
+        
+        Entre em contato, apresente sua ideia e consulte as opções para desenvolver uma peça que combine com sua comemoração. </p>
+        
+        <h3> Dúvidas frequentes sobre topo de bolo personalizado </h3>
+        
+        <h3> 1. Posso colocar nome e idade no topo de bolo? </h3>
+        
+        <p> Sim. É possível desenvolver modelos com nomes, idades, números e mensagens, conforme as opções de personalização disponíveis. </p>
+        
+        <h3> O topo de bolo pode seguir o tema da festa? </h3>
+
+        <p> Sim. A arte pode ser desenvolvida considerando personagens, cores, elementos e referências do tema escolhido. </p>
+        
+        <h3> 3. Posso solicitar um modelo exclusivo? </h3>
+        
+        <p> Consulte a disponibilidade de criação personalizada e apresente suas referências para avaliação. </p>
+
+        <h3> 4. Como escolher o tamanho do topo de bolo? </h3>
+        
+        <p> O tamanho deve considerar as dimensões do bolo e a composição desejada para a decoração. </p>
+ 
+        <h3> 5. Como solicitar um orçamento? </h3>
+        
+        <p> Entre em contato pelo atendimento da Arte & Grafia e informe o tema, o modelo desejado e os detalhes da personalização. </p>
+
+        <h2> Arte & Grafia </h2>
+
+      - Atendimento: Vanessa 
+      - WhatsApp: 21 972135478
+      - Endereço: Rua alegria, 20- Caju - Rio de Janeiro-RJ.
+      - Redes sociais: @artegrafa
+    </div>
+    <div class="acoes-apresentacao">
+      <a class="btn zap-link" href="https://wa.me/qr/XT5UCBTZNL47K1" data-msg="Olá! Vi a página de Topos de Bolo e quero um orçamento.">Pedir no WhatsApp</a>
+      <button type="button" class="btn ghost" onclick="voltarParaPagina()">Voltar para produtos</button>
+    </div>
+  </div>
+</section>
+
+<!-- Página 2: Camisas -->
+<section class="bloco pagina-apresentacao" id="pagina-camisas" style="display: none;">
+  <div class="wrap">
+    <div class="banner-apresentacao">
+      <img src="papelarias-fotos/camisas-banner-3d.png" alt="Camisas personalizadas">
+    </div>
+    <div class="texto-apresentacao">
+      <h2>Camisas Personalizadas</h2>
+      <p>Camisas personalizadas: vista suas ideias e expresse seu estilo1</p>
+
+        <h3>camisas que representem sua personalidade</h3>
+
+        <p>As camisas personalizadas são uma maneira de transformar ideias, desenhos, frases e identidades visuais em peças que podem ser utilizadas em diferentes momentos. Muito além de uma roupa, elas permitem expressar gostos pessoais, representar grupos e transmitir mensagens por meio de estampas exclusivas.
+
+        Esse tipo de personalização atende a diferentes públicos, desde pessoas que desejam criar uma camiseta com uma arte própria até pequenos negócios, equipes, eventos e grupos que procuram peças com uma identidade visual em comum.
+
+        Na Arte & Gráfica, buscamos desenvolver opções de personalização para quem deseja produzir camisas com características próprias, respeitando a proposta de cada projeto e as possibilidades de produção disponíveis.</p>
+
+        <h3>Camisas personalizadas para diferentes estilos e ocasiões</h3>
+
+        Uma das vantagens das camisas personalizadas é a variedade de aplicações. A estampa pode ser desenvolvida para representar uma pessoa, uma marca, uma equipe ou uma ocasião especial.
+
+        <h3>Uso pessoal:</h3> crie camisas com frases, ilustrações, fotografias, referências culturais ou artes que representem seus interesses.
+
+        <h3>Eventos e comemorações:</h3> Produza peças para aniversários, encontros, viagens, festas e celebrações em grupo.
+
+        <h3>Empresas e pequenos negócios:</h3> Utilize camisas com logotipo e identidade visual para identificar colaboradores e fortalecer a apresentação da marca.
+
+        <h3>Equipes e grupos:</h3> Desenvolva modelos para grupos esportivos, projetos, turmas, reuniões e atividades coletivas.
+
+        <h3>Presentes personalizados:</h3> Transforme uma ideia ou mensagem especial em uma peça exclusiva para presentear alguém.
+
+        <h3>Considerações antes de personalizar uma camisa</h3>
+
+        <p> A escolha da camisa começa pela definição do modelo, da cor, do tamanho e da arte que será aplicada.
+
+        A estampa precisa apresentar boa qualidade visual, com imagens em resolução adequada e elementos organizados. Também é importante considerar a região da aplicação, o tamanho do desenho e o contraste entre a arte e a cor do tecido.
+
+        Dependendo da técnica de produção, podem existir diferenças no resultado final, na textura e nos cuidados de conservação. Por isso, vale consultar as especificações disponíveis antes de confirmar o pedido.
+
+        Sua criatividade pode virar uma estampa uma frase marcante, um desenho autoral, uma identidade empresarial ou uma lembrança de um momento especial podem se transformar em uma camisa personalizada.
+
+        Na Arte e Grafia, você pode consultar as opções disponíveis para desenvolver sua peça, verificar os modelos de camisa e conhecer as possibilidades de aplicação de estampas.
+
+        Apresente sua ideia, escolha os detalhes e solicite um orçamento para sua personalização.</p>
+
+        <h3>Dúvidas frequentes sobre camisas personalizadas</h3>
+
+        <h3>1. Posso enviar minha própria arte para estampar uma camisa?</h3>
+
+        <p>Sim, desde que o arquivo esteja adequado às especificações técnicas do processo de produção escolhido.</p>
+
+        <h3>2. É possível personalizar camisas para empresas?</h3>
+        <p>Sim. Camisas com logotipos, nomes e elementos da identidade visual podem ser utilizadas por empresas e pequenos negócios, conforme as opções disponíveis.</p>
+
+        <h3>3. Posso fazer camisas para aniversários e eventos?</h3>
+        <p>Sim. É possível consultar modelos para grupos, comemorações, festas e outras ocasiões.</p>
+
+        <h3>4. Como escolher o tamanho da estampa?</h3>
+
+        <p>A dimensão deve considerar o modelo da camisa, a região de aplicação e o resultado visual desejado.</p>
+
+        <h3>5. Como conservar uma camisa personalizada?</h3>
+
+        <p>Os cuidados dependem do tecido e da técnica de estamparia. Siga as orientações de conservação fornecidas no momento da compra.</p>
+
+        <h3>Arte & Gráfica</h3>
+
+       - Atendimento: Vanessa
+       - WhatsApp: 21 9721345478
+       - Endereço: Rua Alegria, 20 - Caju - Rio de Janeiro - Rj
+       - Redes sociais: @artegrafia</p>
+
+    </div>
+    <div class="acoes-apresentacao">
+      <a class="btn zap-link" href="https://wa.me/qr/XT5UCBTZNL47K1" data-msg="Olá! Vi a página de Camisas e quero um orçamento.">Pedir no WhatsApp</a>
+      <button type="button" class="btn ghost" onclick="voltarParaPagina()">Voltar para produtos</button>
+    </div>
+  </div>
+</section>
+
+<!-- Página 3: Canecas (NOVA) -->
+<section class="bloco pagina-apresentacao" id="pagina-canecas" style="display: none;">
+  <div class="wrap">
+    <div class="banner-apresentacao">
+      <!-- Lembre-se de trocar o src pela foto das suas canecas -->
+      <img src="papelarias-fotos/canecas-banner-3d.png" alt="Canecas personalizadas">
+    </div>
+    <div class="texto-apresentacao">
+      <h2>Canecas Personalizadas</h2>
+      <p>Canecas personalizadas: transforme momentos simples em lembranças especiais</p>
+
+        <h2>Caneca com a sua identidade</h2>
+
+        <p>A caneca personalizada é um produto que combina utilidade, criatividade e valor afetivo. Utilizada no café da manhã, durante o trabalho ou nos momentos de descanso, ela pode receive estampas que representam pessoas, histórias, marcas e ocasiões especiais.
+
+        Com diferentes possibilidades de personalização, uma caneca pode se transformar em um presente criativo, uma lembrança comemorativa ou um item de identificação para empresas e pequenos negócios.
+
+        Na Arte & Grafia, buscamos oferecer alternativas para quem deseja criar canecas com estampas próprias, utilizando nomes, fotografias, frases, ilustrações e outros elementos visuais, conforme os modelos disponíveis.</p>
+
+        <h2>Como personalizar sua caneca</h2>
+
+        <p>As possibilidades de personalização permitem desenvolver produtos para diferentes públicos e ocasiões.
+
+
+        Canecas para presentes: surpreenda amigos, familiares e pessoas especiais com fotografias, nomes, mensagens e artes que tenham significado.
+
+        Canecas para aniversários: crie lembranças personalizadas para aniversariantes, convidados e comemorações temáticas.
+
+        Canecas para empresas: utilize logotipos, frases institucionais e elementos visuais para representar uma marca ou desenvolver brindes.
+
+        Canecas para datas comemorativas: desenvolva modelos para Dia das Mães, Dia dos Pais, Dia dos Professores, Natal e outras celebrações.
+
+        Canecas criativas: escolha estampas com personagens, ilustrações, frases divertidas e referências que combinem com seu estilo.</p>
+
+        <h3>Como desenvolver uma estampa para caneca</h3>
+
+        <p>O primeiro passo é definir o que deseja representar. Uma fotografia pode transformar a caneca em uma lembrança afetiva, enquanto uma frase ou ilustração pode criar um presente descontraído e original.
+
+        Também é importante observar a área disponível para impressão, a posição da estampa e a combinação de cores.
+
+        Para um resultado visual mais agradável, prefira imagens com boa resolução e textos legíveis. Caso queira utilizar logotipos, é interessante enviar o arquivo original ou uma versão de qualidade.
+
+        Antes de finalizar o pedido, confira a arte e todas as informações que serão aplicadas ao produto.</p>
+
+        <h3>Um presente personalizado para diferentes momentos</h3>
+
+        Uma caneca pode acompanhar a rotina de alguém durante muito tempo, tornando-se uma lembrança presente no cotidiano.
+
+        Ela também pode fazer parte de kits de presentes, ações comemorativas e iniciativas de pequenos empreendedores que desejam oferecer produtos personalizados.
+
+        Na Arte & Grafia, você pode consultar os modelos de canecas disponíveis e verificar as possibilidades de personalização para seu projeto.
+
+        Escolha sua ideia, prepare sua arte e entre em contato para solicitar um orçamento.
+
+        <h3>Dúvidas frequentes sobre canecas personalizadas</h3>
+
+        <h3>Posso colocar fotografias na caneca?</h3>
+
+        Sim. Fotografias podem ser utilizadas na composição da arte, desde que apresentem qualidade adequada para impressão.
+
+        <h3>2. Posso personalizar uma caneca com nome e frase?</h3>
+
+        Sim. Nomes, mensagens, frases e ilustrações podem fazer parte da personalização.
+
+        <h3>3. Canecas personalizadas são boas opções para presentes?</h3>
+
+        Sim. São alternativas para aniversários, datas comemorativas, homenagens e lembranças especiais.
+
+        <h3>4. Empresas podem encomendar canecas com logotipo?</h3>
+
+        Sim. Consulte as possibilidades de personalização para produtos corporativos e brindes.
+
+        <h3>5. Como cuidar de uma caneca personalizada?</h3>
+
+        Os cuidados dependem do material e da técnica de impressão. Consulte as recomendações específicas antes de utilizar a caneca em lava-louças ou micro-ondas.
+
+
+        <h3>Arte & Gráfica</h3>
+
+        - Atendimento: Vanessa
+        - WhatsApp: 21 9721345478
+        - Endereço: Rua Alegria, 20 - Caju - Rio de Janeiro - Rj
+        - Redes sociais: @artegrafia</p>
+    </div>
+    <div class="acoes-apresentacao">
+      <a class="btn zap-link" href="https://wa.me/qr/XT5UCBTZNL47K1" data-msg="Olá! Vi a página de Canecas e gostaria de um orçamento.">Pedir no WhatsApp</a>
+      <button type="button" class="btn ghost" onclick="voltarParaPagina()">Voltar para produtos</button>
+    </div>
+  </div>
+</section>
+
+<!-- Página 4: Copos (NOVA) -->
+<section class="bloco pagina-apresentacao" id="pagina-copos" style="display: none;">
+  <div class="wrap">
+    <div class="banner-apresentacao">
+      <!-- Você pode usar uma foto da sua galeria como esta abaixo -->
+      <img src="papelarias-fotos/copo-banner-3d.png" alt="Copos personalizados">
+    </div>
+    <div class="texto-apresentacao">
+      <h2>Copos Personalizados</h2>
+      <p>Copos personalizados: dê mais identidade às suas festas e eventos</p>
+
+        <h3>Personalização que combina com cada comemoração</h3>
+
+        Os copos personalizados são uma alternativa criativa para compor festas, eventos, confraternizações e ações promocionais. Além de serem utilizados para servir bebidas, podem funcionar como lembranças para os convidados e elementos decorativos que acompanham a identidade visual da comemoração.
+
+        Com a possibilidade de incluir nomes, datas, frases, logotipos e ilustrações, cada modelo pode ser desenvolvido de acordo com o tema e a proposta do evento.
+
+        Na Arte & Gráfica, buscamos oferecer opções de personalização de copos para diferentes ocasiões, considerando os modelos, materiais e técnicas de produção disponíveis.
+
+        <h3>Copos personalizados para festas, empresas e eventos</h3>
+
+        Cada evento possui características próprias, e os copos podem acompanhar essa identidade de maneira prática e criativa. 
+        
+        Festas de aniversário: personalize os copos com o nome do aniversariante, idade, tema e elementos da decoração.
+
+        Casamentos e celebrações: desenvolva modelos com nomes, iniciais, datas e mensagens para marcar a ocasião.
+
+        Festas infantis: utilize cores, personagens e ilustrações que combinem com o universo escolhido para a comemoração.
+
+        Confraternizações: crie copos para encontros familiares, reuniões entre amigos e eventos de grupos.
+
+        Empresas e divulgação de marcas: utilize copos personalizados como brindes e materiais de divulgação, conforme a proposta da ação.
+
+        Eventos especiais: personalize produtos para formaturas, encontros, festas temáticas e comemorações diversas.
+
+        <h3>Escolha os detalhes do seu copo personalizado</h3>
+
+        Para desenvolver um produto que combine com seu evento, é importante definir o modelo do copo, a quantidade desejada e a arte que será aplicada.
+
+        A personalização pode seguir uma identidade visual já existente ou partir de uma nova composição gráfica. Cores, nomes, frases e ilustrações devem ser organizados de maneira que a impressão fique legível e harmoniosa.
+
+        Outro ponto importante é verificar o material do copo e as recomendações de utilização. Nem todos os modelos possuem as mesmas características de resistência, reutilização ou compatibilidade com determinados tipos de bebida e temperatura.
+
+        Por isso, consulte sempre as especificações do produto antes de realizar o pedido.
+
+        <h3>Crie uma lembrança que acompanha seu evento</h3>
+
+        Os copos personalizados podem fazer parte da decoração das mesas, da organização dos convidados e da composição de kits comemorativos.
+
+        Uma arte bem planejada ajuda a manter a identidade visual do evento e proporciona uma lembrança que os participantes podem guardar, de acordo com as características do produto escolhido.
+
+        Na Arte & Gráfica, você pode consultar as opções de copos personalizados e verificar as condições para desenvolver seu pedido.
+
+        Entre em contato, apresente o tema da comemoração e solicite um orçamento.
+
+        <h2>Dúvidas frequentes sobre copos personalizados</h2>
+
+        <h3>1. Posso personalizar copos para aniversários?</h3>
+
+        Sim. É possível desenvolver artes com nomes, idades, temas e outros elementos relacionados à comemoração.
+
+        <h3>2. Copos personalizados podem ser utilizados como lembrancinhas?</h3>
+
+        Sim. São uma opção para compor lembranças de festas, eventos e confraternizações.
+
+        <h3>3. Posso colocar o logotipo da minha empresa nos copos?</h3>
+
+        Sim. Consulte as opções de personalização e as especificações necessárias para aplicação do logotipo.
+
+        <h3>4. Existe uma quantidade mínima para encomendar?</h3>
+
+        A quantidade mínima depende do modelo e do processo de produção. Consulte as condições disponíveis com a equipe de atendimento.
+
+        <h3>5. Todos os copos personalizados podem ser reutilizados?</h3>
+
+        Não necessariamente. A possibilidade de reutilização depende do material e das recomendações do fabricante. Verifique as informações do modelo escolhido.
+
+        <h2>Arte & Gráfica</h2>
+
+        - Atendimento: Vanessa
+        - WhatsApp: 21 972135478
+        - Endereço: Rua Alegria, 20 - Caju - Rio de Janeiro -RJ
+        - Redes sociais: @arteegráfica</p>
+    </div>
+    <div class="acoes-apresentacao">
+      <a class="btn zap-link" href="https://wa.me/qr/XT5UCBTZNL47K1" data-msg="Olá! Vi a página de Copos e gostaria de um orçamento.">Pedir no WhatsApp</a>
+      <button type="button" class="btn ghost" onclick="voltarParaPagina()">Voltar para produtos</button>
+    </div>
+  </div>
+</section>
+
+<!-- Página 5: Papelaria Personalizada (NOVA) -->
+<section class="bloco pagina-apresentacao" id="pagina-papelaria" style="display: none;">
+  <div class="wrap">
+    <div class="banner-apresentacao">
+      <!-- Lembre-se de trocar o src pela foto da sua papelaria -->
+      <img src="papelarias-fotos/lembrazinhas.jpeg" alt="Papelaria personalizada">
+    </div>
+    <div class="texto-apresentacao">
+      <h2>Papelaria Personalizada</h2>
+      <p>Papelaria personalizada: organize, identifique e personalize suas ideias.</p>
+
+        <h2>Papelaria feita para acompanhar sua rotina</h2>
+
+        A papelaria personalizada reúne produtos que ajudam a organizar atividades, identificar materiais e tornar tarefas do cotidiano mais práticas e criativas.
+
+        Seja para estudar, trabalhar, planejar compromissos ou desenvolver um pequeno negócio, os itens de papelaria podem ser adaptados ao estilo e às necessidades de cada pessoa.
+
+        Na Arte & Gráfica, buscamos oferecer alternativas de papelaria e impressão personalizada, com possibilidades para quem deseja criar materiais exclusivos para uso pessoal, escolar ou profissional.
+
+        Nosso objetivo é ampliar continuamente as opções de produtos, reunindo soluções que valorizem a criatividade e a organização.
+
+        <h2>Produtos de papelaria para diferentes necessidades</h2>
+
+        A papelaria personalizada pode atender a diferentes momentos da rotina. <h3>Conheça algumas possibilidades:</h3>
+
+        <h3>Agendas personalizadas:</h3> ajudam a organizar compromissos, tarefas, horários e objetivos. Podem receber nomes, frases e elementos gráficos de preferência do cliente.
+
+        <h3>Blocos de anotações:</h3> ideais para registrar ideias, listas, lembretes, informações de trabalho e atividades escolares.
+
+        <h3>Cadernos personalizados:</h3> permitem escolher capas com nomes, ilustrações, personagens, fotografias e outros elementos visuais, conforme as opções disponíveis.
+
+        <h3>Etiquetas escolares:</h3> facilitam a identificação de cadernos, livros, estojos, garrafas e outros materiais utilizados na escola.
+
+        <h3>Adesivos personalizados:</h3> podem ser utilizados para decorar objetos, identificar produtos, complementar embalagens e desenvolver projetos criativos.
+
+        <h3>Calendários personalizados:</h3> auxiliam na visualização de datas e no planejamento de atividades, além de poderem ser utilizados como presentes e materiais promocionais.
+
+        <h3>Tags e cartões:</h3> complementam embalagens, presentes, lembranças e produtos artesanais, adicionando informações e mensagens especiais.
+
+        <h3>Papelaria personalizada para estudar, trabalhar e empreender</h3>
+
+        <p>Os materiais de papelaria podem ser utilizados de diferentes maneiras, dependendo da rotina de cada cliente.
+
+        Para estudantes, cadernos, etiquetas, blocos e planejadores podem contribuir para a organização dos estudos e a identificação dos materiais escolares.
+
+        Para profissionais autônomos, agendas, cartões, blocos e outros impressos ajudam a estruturar atividades e manter informações organizadas.
+
+        Já para pequenos empreendedores, etiquetas, adesivos, tags e cartões de agradecimento podem complementar embalagens e contribuir para a apresentação dos produtos comercializados.
+
+        A personalização permite adaptar esses materiais a diferentes estilos, utilizando cores, nomes, logotipos, frases e ilustrações.</p>
+
+        <h3>Como escolher os materiais de papelaria</h3>
+
+        <p>Antes de escolher um produto, pense em como ele será utilizado. Uma agenda, por exemplo, precisa apresentar uma organização interna adequada à rotina do usuário. Já uma etiqueta deve ter dimensões compatíveis com o objeto em que será aplicada.
+
+        Também é importante considerar a qualidade do papel, o formato, a quantidade de páginas, o tipo de impressão e os acabamentos disponíveis.
+
+        Na escolha da arte, procure manter uma boa distribuição dos elementos visuais e utilizar fontes que facilitem a leitura. Assim, o material pode unir aparência agradável e funcionalidade.</p>
+
+        <h3>Dê personalidade aos seus materiais</h3>
+
+        <p>A personalização permite transformar produtos comuns em materiais que carregam características próprias. Uma capa com seu nome, um bloco com a identidade visual da sua empresa ou etiquetas com uma arte exclusiva são exemplos de como pequenos detalhes podem fazer diferença.
+
+        Na Arte & Gráfica, você pode consultar as opções de papelaria personalizada e conhecer as possibilidades de produção disponíveis.
+
+        Apresente sua ideia, escolha os detalhes e solicite um orçamento para desenvolver materiais que acompanhem sua rotina.</p>
+
+        <h2>Dúvidas frequentes sobre papelaria personalizada</h2>
+
+        <h3>1. Quais produtos podem ser personalizados?</h3>
+
+        <p>As possibilidades incluem agendas, cadernos, blocos de anotações, etiquetas escolares, adesivos, calendários, tags e cartões, conforme o catálogo disponível.</p>
+
+        <h3>2. Posso personalizar materiais escolares com meu nome?</h3>
+
+        <p></p>Sim. É possível consultar opções de etiquetas, capas e outros materiais com nomes e elementos visuais personalizados.</p>
+
+        <h3>3. Pequenos empreendedores podem encomendar papelaria personalizada?</h3>
+
+        <p></p>Sim. Etiquetas, adesivos, tags e cartões são alternativas para complementar a apresentação de produtos e embalagens.</p>
+
+        <h3>4. Posso enviar minha própria arte?</h3>
+
+        <p></p>Sim, conforme as especificações técnicas de cada produto. Os arquivos devem apresentar resolução e dimensões adequadas para impressão.</p>
+
+        <h3>5. Como solicitar produtos personalizados?</h3>
+
+        <p></div>p>Entre em contato com a Arte & Gráfica, informe os produtos desejados e apresente os detalhes da personalização para consultar as condições de produção.</p>
+
+        <h2>Arte & Gráfica</h2>
+
+        - Atendimento: Vanessa
+        - WhatsApp: 21 972135478
+        - Endereço: Rua Alegria, 20 - Caju - Rio de Janeiro -RJ
+        - Redes sociais: @arteegráfica
+    </div>
+    <div class="acoes-apresentacao">
+      <a class="btn zap-link" href="https://wa.me/qr/XT5UCBTZNL47K1" data-msg="Olá! Vi a página de Papelaria Personalizada e gostaria de um orçamento.">Pedir no WhatsApp</a>
+      <button type="button" class="btn ghost" onclick="voltarParaPagina()">Voltar para produtos</button>
+    </div>
+  </div>
+</section>
+
+<section class="bloco" id="galeria">
+  <div class="wrap">
+    <div class="titulo">
+      <h2>Galeria de trabalhos</h2>
+      <p>Em breve, fotos reais dos nossos produtos e encomendas.</p><div class="divisor">♥</div>
+    </div>
+
+    <div class="galeria">
+      <div><img src="papelarias-fotos/lembrazinhas.jpeg" alt="Foto do trabalho 1"></div>
+      <div><img src="papelarias-fotos/chaveiros.jpeg" alt="Foto do trabalho 2"></div>
+      <div><img src="papelarias-fotos/copos-perso1.jpeg" alt="Foto do trabalho 3"></div>
+      <div><img src="../galeria -papelaria/Camisa+topamdDormi.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/camisa-bebe.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/camisa-mulher.2.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/lemraça-naruto.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/camisa-mulher.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/copo-festa.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/efeito-mario.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/lambraça-elza.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/camisete+xicara-nowUnited.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/xicara.1.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/xicara.2.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/topo-criança.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/camisa-superMan.jpeg" alt=""></div>
+      <div><img src="../galeria -papelaria/topo-anaCastela.jpeg" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="orcamento">
+  <div class="wrap">
+    <div class="slogan">Mais que impressão, realizamos ideias</div>
+    <h2>Peça seu orçamento</h2>
+    <p>Preencha e enviaremos sua mensagem direto para o nosso WhatsApp.</p>
+    
+    <form class="orc" id="form">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <select id="produto">
+        <option>Topos de bolo</option>
+        <option>Camisas personalizadas</option>
+        <option>Canecas</option>
+        <option>Copos</option>
+        <option>Papelaria personalizada</option>
+        <option>Xerox / Impressão / Plastificação</option>
+        <option>Outro</option>
+      </select>
+
+      <textarea id="detalhes" rows="3" placeholder="Conte sua ideia (tema, quantidade, prazo)"></textarea>
+
+      <button class="btn" type="submit" style="background:#fff;color:var(--coral)">Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer id="contato">
+  <div class="wrap">
+    <div><h4>Arte & Gráfica</h4>
+      <p>Personalizados e impressões.<br>Sua ideia, nosso papel!</p>
+    </div>
+
+    <div>
+      <h4>Contato</h4>
+      <p>WhatsApp: 
+        <a class="zap-link" href="https://wa.me/qr/XT5UCBTZNL47K1" data-msg="Olá! Vim pelo site da Arte & Gráfica.">(21) 97213-5478</a>
+        <br>Instagram: <a href="https://instagram.com/arteegrafiica" target="_blank" rel="noopener">@arteegrafiica</a>
+      </p>
+    </div>
+
+    <div><h4>Menu</h4>
+      <p>
+        <a href="#produtos">Produtos</a><br><a href="#servicos">Impressões</a><br><a href="#orcamento">Orçamento</a>
+      </p>
+    </div>
+  </div>
+  <div>
+      <h4>Contato</h4>
+      <p>WhatsApp: 
+        <a class="zap-link" href="https://wa.me/qr/3PPQZ3HNDEM6D1" data-msg="Olá! quer desenvover o seu site.">(21) 9 9520-6211</a>
+        <br>Conheça o meu trabalho: <a href="https://linktr.ee/Ds3.Oficial" target="_blank" rel="noopener">Densenvolvedor Web</a>
+      </p>
+    </div>
+  <p class="copy">© 2026 Arte & Gráfica. Todos os direitos reservados.</p>
+  <p class="copy">Site desenvolvindo por Daniel Silva.</p>
+</footer>
+
+<a class="zap zap-link" href="https://wa.me/qr/XT5UCBTZNL47K1" data-msg="Olá! Vim pelo site da Arte & Gráfica." aria-label="Falar no WhatsApp">💬</a>
+<script src="script.js"></script>
+<script>
+  let slideAtual = 0;
+  const slides = document.querySelectorAll('#carrosselProdutos .carrossel-slides img');
+
+  setInterval(()=> {
+    slides[slideAtual].classList.remove('ativo');
+    slideAtual = (slideAtual +1) % slides.length;
+    slides[slideAtual].classList.add('ativo');
+  }, 3000);
+</script>
+</body>
+</html>
