@@ -1,24 +1,24 @@
 const NUMERO = "5521972135478";
-const zapUrl = msg => `https://wa.me/qr/XT5UCBTZNL47K1/${NUMERO}?text=${encodeURIComponent(msg)}`;
+const zapUrl = (msg)=> `https://wa.me/${NUMERO}?text=${encodeURIComponent(msg)}`;
 
 document.querySelectorAll(".zap-link").forEach(a => {
-  a.href = zapUrl(a.dataset.msg);
+  a.href = zapUrl(a.dataset.msg ||"");
   a.target = "_blank";
-  a.rel = "noopener";
+  a.rel = "noopener noreferrer";
 });
 
 const menu = document.getElementById("menu");
-document.getElementById("menuBtn").onclick = () => menu.classList.toggle("aberto");
-menu.querySelectorAll("a").forEach(a => a.onclick = () => menu.classList.remove("aberto"));
-
-document.getElementById("form").addEventListener("submit", e => {
-  e.preventDefault();
+const menuBtn = document.getElementById("menuBtn");
+if (menu && menuBtn) {
+  menuBtn.onclick = () => menu.classList.toggle("aberto");
+  menu.querySelectorAll("a").forEach(a => a.onclick = () => menu.classList.remove("aberto"));
+}
   const nome = document.getElementById("nome").value.trim();
   const produto = document.getElementById("produto").value;
   const detalhes = document.getElementById("detalhes").value.trim();
   const msg = `Olá! Meu nome é ${nome}. Gostaria de um orçamento de: ${produto}.` + (detalhes ? ` Detalhes: ${detalhes}` : "");
   window.open(zapUrl(msg), "_blank");
-});
+;
 
 /* Função para abrir a página de apresentação de um produto */
 function abrirPagina(idDaPagina) {
