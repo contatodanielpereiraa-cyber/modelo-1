@@ -557,14 +557,3 @@ nav ul{
 .btn-volta-apresentacao:hover{
     background-color: #d0d0d0;
 }
-
-.footer .desenvolvedor {
-    width: 100%;
-    text-align: center;
-    margin-top: 20px
-}
-
-.footer .desenvolvedor a{
-    color: inherit;
-    text-decoration: underline;
-}
