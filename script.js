@@ -13,11 +13,17 @@ if (menu && menuBtn) {
   menuBtn.onclick = () => menu.classList.toggle("aberto");
   menu.querySelectorAll("a").forEach(a => a.onclick = () => menu.classList.remove("aberto"));
 }
-  const nome = document.getElementById("nome").value.trim();
-  const produto = document.getElementById("produto").value;
-  const detalhes = document.getElementById("detalhes").value.trim();
-  const msg = `Olá! Meu nome é ${nome}. Gostaria de um orçamento de: ${produto}.` + (detalhes ? ` Detalhes: ${detalhes}` : "");
-  window.open(zapUrl(msg), "_blank");
+  const form = document.getElementById("form");
+  if (form) {
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nome = document.getElementById("nome").value.trim();
+      const produto = document.getElementById("produto").value;
+      const detalhes = document.getElementById("detalhes").value.trim();
+      const msg = `Olá! Meu nome é ${nome}. Gostaria de um orçamento de: ${produto}.` + (detalhes ? ` Detalhes: ${detalhes}` : "");
+      window.open(zapUrl(msg), "_blank");
+    });
+  }
 ;
 
 /* Função para abrir a página de apresentação de um produto */
